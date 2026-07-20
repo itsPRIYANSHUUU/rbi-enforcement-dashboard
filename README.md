@@ -1,7 +1,9 @@
 
 # Regulatory Risk Intelligence Dashboard
 > An automated data pipeline and visual intelligence tool that transforms unstructured RBI enforcement press releases into actionable risk insights & interactive risk dashboard.
-> 
+>
+> ![Dashboard Preview](visuals/dashboard.png)
+
 ## Table of Contents
 1. [Project Overview](#1-project-overview)
 2. [Objectives](#2-objectives)
